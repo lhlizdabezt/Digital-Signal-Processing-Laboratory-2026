@@ -7,9 +7,12 @@ venv/
 dist/
 build/
 tmp/
+**/.edge-profile*/
+**/release_render*/
+**/rendered_*/
+vendor/
 *.html
 *.log
 *.bak
 .DS_Store
 Thumbs.db
-

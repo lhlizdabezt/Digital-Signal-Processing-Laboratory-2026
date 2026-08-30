@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -14,11 +15,13 @@ STUDENT_IDS = ("22207056", "24207008")
 STUDENT_NAMES = ("LUONG HAI LONG", "TRAN TAN DAT")
 
 PAIRS = (
+    ("labs/lab-01/DSP2025 Lab1 22207056 24207008.ipynb", "labs/lab-01/DSP2025 Lab1 22207056 24207008.pdf", 21),
     ("labs/lab-02/DSP2026 Lab2 22207056 24207008.ipynb", "labs/lab-02/DSP2026 Lab2 22207056 24207008.pdf", 20),
     ("labs/lab-03/DSP2026 Lab3 22207056 24207008.ipynb", "labs/lab-03/DSP2026 Lab3 22207056 24207008.pdf", 34),
     ("labs/lab-04/DSP2026 Lab4 24207008 22207056.ipynb", "labs/lab-04/DSP2026 Lab4 24207008 22207056.pdf", 18),
     ("labs/lab-05/DSP2026 Lab5 24207008 22207056.ipynb", "labs/lab-05/DSP2026 Lab5 24207008 22207056.pdf", 20),
     ("labs/lab-06/DSP2026 Lab6 22207056 24207008.ipynb", "labs/lab-06/DSP2026 Lab6 22207056 24207008.pdf", 15),
+    ("labs/lab-07/DSP2026 Lab7 22207056 24207008.ipynb", "labs/lab-07/DSP2026 Lab7 22207056 24207008.pdf", 20),
     ("exam-review/rapid-review/DSP2026 LabOnTap 22207056 24207008.ipynb", "exam-review/rapid-review/DSP2026 LabOnTap 22207056 24207008.pdf", 14),
 )
 
@@ -37,61 +40,18 @@ AUDIO_FILES = (
     "labs/lab-06/violin_original.wav",
     "labs/lab-06/violin_noise.wav",
     "labs/lab-06/violin_filtered_iir.wav",
+    "labs/lab-07/violin_original.wav",
+    "labs/lab-07/voice.wav",
 )
 
 
 def ascii_fold(value: str) -> str:
-    replacements = str.maketrans(
-        {
-            "Ư": "U",
-            "Ơ": "O",
-            "Đ": "D",
-            "Ấ": "A",
-            "Ầ": "A",
-            "Ậ": "A",
-            "Á": "A",
-            "À": "A",
-            "Ả": "A",
-            "Ã": "A",
-            "Ạ": "A",
-            "Ê": "E",
-            "Ế": "E",
-            "Ề": "E",
-            "Ệ": "E",
-            "É": "E",
-            "È": "E",
-            "Ẻ": "E",
-            "Ẽ": "E",
-            "Ẹ": "E",
-            "Í": "I",
-            "Ì": "I",
-            "Ỉ": "I",
-            "Ĩ": "I",
-            "Ị": "I",
-            "Ó": "O",
-            "Ò": "O",
-            "Ỏ": "O",
-            "Õ": "O",
-            "Ọ": "O",
-            "Ô": "O",
-            "Ố": "O",
-            "Ồ": "O",
-            "Ộ": "O",
-            "Ú": "U",
-            "Ù": "U",
-            "Ủ": "U",
-            "Ũ": "U",
-            "Ụ": "U",
-            "Ý": "Y",
-            "Ỳ": "Y",
-            "Ỷ": "Y",
-            "Ỹ": "Y",
-            "Ỵ": "Y",
-            "–": "-",
-            "—": "-",
-        }
+    value = value.upper().replace("Đ", "D")
+    return "".join(
+        character
+        for character in unicodedata.normalize("NFKD", value)
+        if not unicodedata.combining(character)
     )
-    return value.upper().translate(replacements)
 
 
 def validate_notebook(path: Path) -> dict[str, int]:

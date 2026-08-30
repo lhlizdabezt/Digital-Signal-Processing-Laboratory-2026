@@ -1,6 +1,12 @@
 {
   "status": "PASS",
   "notebooks": {
+    "labs/lab-01/DSP2025 Lab1 22207056 24207008.ipynb": {
+      "cells": 57,
+      "code_cells": 23,
+      "errors": 0,
+      "unexecuted": 0
+    },
     "labs/lab-02/DSP2026 Lab2 22207056 24207008.ipynb": {
       "cells": 53,
       "code_cells": 18,
@@ -31,6 +37,12 @@
       "errors": 0,
       "unexecuted": 0
     },
+    "labs/lab-07/DSP2026 Lab7 22207056 24207008.ipynb": {
+      "cells": 54,
+      "code_cells": 26,
+      "errors": 0,
+      "unexecuted": 0
+    },
     "exam-review/rapid-review/DSP2026 LabOnTap 22207056 24207008.ipynb": {
       "cells": 23,
       "code_cells": 14,
@@ -39,6 +51,11 @@
     }
   },
   "pdfs": {
+    "labs/lab-01/DSP2025 Lab1 22207056 24207008.pdf": {
+      "pages": 21,
+      "text_characters": 12205,
+      "replacement_characters": 0
+    },
     "labs/lab-02/DSP2026 Lab2 22207056 24207008.pdf": {
       "pages": 20,
       "text_characters": 17889,
@@ -62,6 +79,11 @@
     "labs/lab-06/DSP2026 Lab6 22207056 24207008.pdf": {
       "pages": 15,
       "text_characters": 21885,
+      "replacement_characters": 0
+    },
+    "labs/lab-07/DSP2026 Lab7 22207056 24207008.pdf": {
+      "pages": 20,
+      "text_characters": 24040,
       "replacement_characters": 0
     },
     "exam-review/rapid-review/DSP2026 LabOnTap 22207056 24207008.pdf": {
@@ -109,6 +131,12 @@
     },
     "labs/lab-06/violin_filtered_iir.wav": {
       "bytes": 441044
+    },
+    "labs/lab-07/violin_original.wav": {
+      "bytes": 441044
+    },
+    "labs/lab-07/voice.wav": {
+      "bytes": 247938
     }
   }
 }

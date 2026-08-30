@@ -9,11 +9,13 @@ from nbclient import NotebookClient
 
 ROOT = Path(__file__).resolve().parents[1]
 NOTEBOOKS = (
+    "labs/lab-01/DSP2025 Lab1 22207056 24207008.ipynb",
     "labs/lab-02/DSP2026 Lab2 22207056 24207008.ipynb",
     "labs/lab-03/DSP2026 Lab3 22207056 24207008.ipynb",
     "labs/lab-04/DSP2026 Lab4 24207008 22207056.ipynb",
     "labs/lab-05/DSP2026 Lab5 24207008 22207056.ipynb",
     "labs/lab-06/DSP2026 Lab6 22207056 24207008.ipynb",
+    "labs/lab-07/DSP2026 Lab7 22207056 24207008.ipynb",
     "exam-review/rapid-review/DSP2026 LabOnTap 22207056 24207008.ipynb",
 )
 
@@ -47,4 +49,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

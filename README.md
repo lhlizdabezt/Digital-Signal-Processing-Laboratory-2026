@@ -22,43 +22,62 @@
 
 ## Project scope
 
-This repository presents the complete working path from discrete-time systems to practical FIR and IIR audio filtering. Each laboratory folder contains the executed Jupyter notebook, its searchable PDF report, and any audio files required to reproduce the signal-processing examples.
+This repository follows the course sequence from time-domain signals and discrete-time systems through Fourier analysis and practical digital-filter design. Every study includes its executed Jupyter notebook and searchable PDF report. Required audio fixtures are stored beside the notebooks that use them.
 
-The repository documentation is written in US English. The submitted notebooks and reports retain the course language and lecturer-aligned notation used for the original assignments.
+Repository documentation is written in US English. Submitted notebooks and reports retain the course language, equations, and lecturer-aligned notation of the original assignments.
 
 | Study | Engineering focus | Notebook | Report | Evidence |
 |---|---|---|---|---|
+| Lab 1 | Time-domain signals, sampling, aliasing, and synthesized tones | [IPYNB](labs/lab-01/DSP2025%20Lab1%2022207056%2024207008.ipynb) | [PDF](labs/lab-01/DSP2025%20Lab1%2022207056%2024207008.pdf) | 57 cells, 23 executed code cells, 21 pages |
 | Lab 2 | Discrete-time LTI systems, convolution, and time-domain properties | [IPYNB](labs/lab-02/DSP2026%20Lab2%2022207056%2024207008.ipynb) | [PDF](labs/lab-02/DSP2026%20Lab2%2022207056%2024207008.pdf) | 53 cells, 18 executed code cells, 20 pages |
 | Lab 3 | DTFT/DFT, spectra, Parseval verification, and gunshot-audio analysis | [IPYNB](labs/lab-03/DSP2026%20Lab3%2022207056%2024207008.ipynb) | [PDF](labs/lab-03/DSP2026%20Lab3%2022207056%2024207008.pdf) | 67 cells, 27 executed code cells, 34 pages |
 | Lab 4 | Frequency response, `scipy.signal.freqz`, and LTI audio filtering | [IPYNB](labs/lab-04/DSP2026%20Lab4%2024207008%2022207056.ipynb) | [PDF](labs/lab-04/DSP2026%20Lab4%2024207008%2022207056.pdf) | 33 cells, 11 executed code cells, 18 pages |
-| Lab 5 | FIR window design, Kaiser design, frequency response, and violin-noise removal | [IPYNB](labs/lab-05/DSP2026%20Lab5%2024207008%2022207056.ipynb) | [PDF](labs/lab-05/DSP2026%20Lab5%2024207008%2022207056.pdf) | 38 cells, 15 executed code cells, 20 pages |
-| Lab 6 | Butterworth, Chebyshev I/II, Elliptic IIR design, and audio filtering | [IPYNB](labs/lab-06/DSP2026%20Lab6%2022207056%2024207008.ipynb) | [PDF](labs/lab-06/DSP2026%20Lab6%2022207056%2024207008.pdf) | 31 cells, 11 executed code cells, 15 pages |
+| Lab 5 | FIR window and Kaiser design with violin-noise removal | [IPYNB](labs/lab-05/DSP2026%20Lab5%2024207008%2022207056.ipynb) | [PDF](labs/lab-05/DSP2026%20Lab5%2024207008%2022207056.pdf) | 38 cells, 15 executed code cells, 20 pages |
+| Lab 6 | Butterworth, Chebyshev I/II, and Elliptic IIR filtering | [IPYNB](labs/lab-06/DSP2026%20Lab6%2022207056%2024207008.ipynb) | [PDF](labs/lab-06/DSP2026%20Lab6%2022207056%2024207008.pdf) | 31 cells, 11 executed code cells, 15 pages |
+| Lab 7 | Spectrum analysis; FIR/IIR notch, band-pass, and reconstruction filters | [IPYNB](labs/lab-07/DSP2026%20Lab7%2022207056%2024207008.ipynb) | [PDF](labs/lab-07/DSP2026%20Lab7%2022207056%2024207008.pdf) | 54 cells, 26 executed code cells, 20 pages |
 | Rapid review | FFT, frequency response, FIR, IIR, and three reference exam codes | [IPYNB](exam-review/rapid-review/DSP2026%20LabOnTap%2022207056%2024207008.ipynb) | [PDF](exam-review/rapid-review/DSP2026%20LabOnTap%2022207056%2024207008.pdf) | 23 cells, 14 executed code cells, 14 pages |
 
-Three compact solved papers are available under [`exam-review/worked-papers`](exam-review/worked-papers). They cover reference codes 01, 02, and 03 without adding unverified questions.
+Three compact solved papers are available under [`exam-review/worked-papers`](exam-review/worked-papers). Standalone HTML exports for all eight studies are included in the latest release rather than duplicated in Git history.
 
 ## Visual evidence
 
 <table>
   <tr>
-    <td width="33%"><img src="assets/previews/lab-02-cover.png" alt="Lab 2 report cover" width="100%" /></td>
-    <td width="33%"><img src="assets/previews/lab-03-cover.png" alt="Lab 3 report cover" width="100%" /></td>
-    <td width="33%"><img src="assets/previews/lab-04-cover.png" alt="Lab 4 report cover" width="100%" /></td>
+    <td width="50%"><img src="assets/previews/lab-01-cover.png" alt="Lab 1 time-domain signals report cover" width="100%" /><br /><sub>Lab 1 - time-domain signals and sampling</sub></td>
+    <td width="50%"><img src="assets/previews/lab-02-cover.png" alt="Lab 2 discrete-time LTI systems report cover" width="100%" /><br /><sub>Lab 2 - discrete-time LTI systems</sub></td>
   </tr>
   <tr>
-    <td align="center">Time-domain LTI systems</td>
-    <td align="center">Fourier-domain analysis</td>
-    <td align="center">Frequency-response analysis</td>
+    <td width="50%"><img src="assets/previews/lab-03-cover.png" alt="Lab 3 Fourier analysis report cover" width="100%" /><br /><sub>Lab 3 - Fourier-domain analysis</sub></td>
+    <td width="50%"><img src="assets/previews/lab-04-cover.png" alt="Lab 4 frequency-response report cover" width="100%" /><br /><sub>Lab 4 - frequency response</sub></td>
   </tr>
   <tr>
-    <td width="33%"><img src="assets/previews/lab-05-cover.png" alt="Lab 5 FIR report cover" width="100%" /></td>
-    <td width="33%"><img src="assets/previews/lab-06-cover.png" alt="Lab 6 IIR report cover" width="100%" /></td>
-    <td width="33%"><img src="assets/previews/rapid-review-cover.png" alt="DSP rapid-review report cover" width="100%" /></td>
+    <td width="50%"><img src="assets/previews/lab-05-cover.png" alt="Lab 5 FIR design report cover" width="100%" /><br /><sub>Lab 5 - FIR design</sub></td>
+    <td width="50%"><img src="assets/previews/lab-06-cover.png" alt="Lab 6 IIR design report cover" width="100%" /><br /><sub>Lab 6 - IIR design</sub></td>
   </tr>
   <tr>
-    <td align="center">FIR design</td>
-    <td align="center">IIR design</td>
-    <td align="center">Exam review</td>
+    <td width="50%"><img src="assets/previews/lab-07-cover.png" alt="Lab 7 digital-filter design report cover" width="100%" /><br /><sub>Lab 7 - applied digital filters</sub></td>
+    <td width="50%"><img src="assets/previews/rapid-review-cover.png" alt="DSP rapid-review report cover" width="100%" /><br /><sub>Rapid review - exam preparation</sub></td>
+  </tr>
+</table>
+
+### Sampling and aliasing evidence
+
+<table>
+  <tr>
+    <td width="50%"><img src="labs/lab-01/figures/fig_4f_subplots.png" alt="Comparison of source, additive, and multiplicative time-domain signals" width="100%" /></td>
+    <td width="50%"><img src="labs/lab-01/figures/fig_5a_alias_fs5.png" alt="Aliasing comparison at a five-hertz sampling rate" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Time-domain signal composition</td>
+    <td align="center">Aliasing at 5 Hz</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="labs/lab-01/figures/fig_5b_alias_fs10_fs50.png" alt="Aliasing comparison at ten-hertz and fifty-hertz sampling rates" width="100%" /></td>
+    <td width="50%"><img src="labs/lab-01/figures/fig_6b_audio_notes.png" alt="Waveforms for synthesized musical notes" width="100%" /></td>
+  </tr>
+  <tr>
+    <td align="center">Sampling-rate comparison</td>
+    <td align="center">Synthesized audio tones</td>
   </tr>
 </table>
 
@@ -67,17 +86,19 @@ Three compact solved papers are available under [`exam-review/worked-papers`](ex
 ```text
 .
 |-- labs/
+|   |-- lab-01/                Time-domain signals and sampling
 |   |-- lab-02/                Discrete-time LTI systems
 |   |-- lab-03/                Fourier analysis and gunshot audio
 |   |-- lab-04/                Frequency-response analysis
 |   |-- lab-05/                FIR design and violin filtering
-|   `-- lab-06/                IIR design and violin filtering
+|   |-- lab-06/                IIR design and violin filtering
+|   `-- lab-07/                Applied FIR/IIR filter design
 |-- exam-review/
 |   |-- rapid-review/          Executed review notebook and report
 |   `-- worked-papers/         Solved reference papers 01-03
 |-- assets/previews/           Rendered report evidence
-|-- tools/validate_release.py  Deterministic release audit
-`-- qa/validation-report.json  Latest local validation record
+|-- tools/                     Execution and deterministic release audits
+`-- qa/validation-report.json  Latest validation record
 ```
 
 ## Run locally
@@ -89,74 +110,59 @@ Three compact solved papers are available under [`exam-review/worked-papers`](ex
    cd Digital-Signal-Processing-Laboratory-2026
    ```
 
-2. Create a virtual environment.
-
-   ```bash
-   python -m venv .venv
-   ```
-
-3. Activate it and install the dependencies.
-
-   Windows PowerShell:
+2. Create and activate a virtual environment.
 
    ```powershell
+   python -m venv .venv
    .\.venv\Scripts\Activate.ps1
    python -m pip install -r requirements.txt
    ```
 
-   Linux or macOS:
-
-   ```bash
-   source .venv/bin/activate
-   python -m pip install -r requirements.txt
-   ```
-
-4. Start JupyterLab.
+3. Start JupyterLab and open a notebook from its own laboratory folder.
 
    ```bash
    jupyter lab
    ```
 
-5. Open a notebook from its own laboratory folder. Audio-processing notebooks resolve `.wav` files relative to that folder.
-
-6. Run the release audit.
+4. Re-execute every published notebook, then run the release audit.
 
    ```bash
+   python tools/execute_notebooks.py --kernel python3
    python tools/validate_release.py
    ```
 
-To rebuild every saved notebook output before the audit, run:
-
-```bash
-python tools/execute_notebooks.py --kernel python3
-```
+Audio-processing notebooks resolve `.wav` files relative to their laboratory folders. Lab 7 now fails clearly when an input is missing; it does not fall back to a machine-specific path.
 
 ## Verification record
 
-The current release passed the following checks before publication:
+The current release passed these publication checks:
 
-- 6 structurally valid notebooks with 245 cells and 96 executed code cells.
+- 8 structurally valid notebooks with 356 cells and 145 executed code cells.
 - 0 notebook error outputs and 0 unexecuted non-empty code cells.
-- 9 searchable PDFs with 139 pages and no Unicode replacement characters.
-- Student names and IDs found in every submitted notebook and report.
-- 8 required input/output audio files present and non-empty.
-- Line-free SVG visuals use ASCII-safe English text with separate text and animation zones.
+- 11 searchable PDFs with 180 pages and no Unicode replacement characters.
+- Both student IDs and names found in every submitted notebook; both IDs found in every submitted report.
+- 10 required audio files present and non-empty.
+- README links resolve locally; project SVGs use ASCII-safe English text with no path, line, or polyline elements.
 
-The validation script checks structure, saved execution state, PDF text layers, page counts, identity metadata, and required audio fixtures. It does not claim numerical equivalence across every future SciPy release.
+The audit checks saved execution state, PDF text layers, page counts, identity metadata, audio fixtures, local links, and SVG structure. It does not claim numerical equivalence across every future SciPy release.
 
 ## FAQ
 
-### Why are the notebooks not translated?
+### Why are the submitted notebooks not translated?
 
-They are submitted coursework. Their language and notation are preserved to match the lecturer's requirements. Repository-level documentation is in US English.
+Their course language and notation are preserved as academic records. Repository-level navigation, captions, labels, and instructions are in US English.
 
-### Why are the lecturer textbooks not included?
+### Why are lecturer textbooks and assignment templates excluded?
 
-They are source material, not student-authored portfolio artifacts. The repository contains only the completed work and the files needed to reproduce it.
+They are source material rather than student-authored portfolio artifacts. Public redistribution rights were not established, so the repository contains the completed work and only the files required to reproduce it.
+
+### Why are browser profiles, render tests, and vendor folders excluded?
+
+They are machine-specific build residue, not coursework evidence. Excluding them keeps the repository reproducible and prevents cached local data from being published.
 
 ### Why do some filenames list the student IDs in a different order?
 
-The filenames preserve the final submitted artifact names. Both students and both IDs are verified inside each notebook and report.
+Final submitted filenames are preserved. The audit verifies both students inside every notebook and report.
 
 ### Can I reuse the solutions?
 
@@ -181,4 +187,4 @@ Use them for study and comparison only. Follow your institution's academic-integ
 
 ## Release and reuse boundaries
 
-Download the latest checked package from [GitHub Releases](https://github.com/lhlizdabezt/Digital-Signal-Processing-Laboratory-2026/releases/latest). See [NOTICE.md](NOTICE.md) for attribution and academic-integrity boundaries.
+Download versioned notebooks, reports, HTML exports, and validation evidence from [GitHub Releases](https://github.com/lhlizdabezt/Digital-Signal-Processing-Laboratory-2026/releases/latest). See [NOTICE.md](NOTICE.md) for attribution and academic-integrity boundaries.
