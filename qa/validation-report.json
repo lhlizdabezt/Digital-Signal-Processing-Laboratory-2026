@@ -1,49 +1,49 @@
 {
   "status": "PASS",
   "notebooks": {
-    "labs/lab-01/DSP2025 Lab1 22207056 24207008.ipynb": {
+    "labs/lab-01/dsp-lab-01.ipynb": {
       "cells": 57,
       "code_cells": 23,
       "errors": 0,
       "unexecuted": 0
     },
-    "labs/lab-02/DSP2026 Lab2 22207056 24207008.ipynb": {
+    "labs/lab-02/dsp-lab-02.ipynb": {
       "cells": 53,
       "code_cells": 18,
       "errors": 0,
       "unexecuted": 0
     },
-    "labs/lab-03/DSP2026 Lab3 22207056 24207008.ipynb": {
+    "labs/lab-03/dsp-lab-03.ipynb": {
       "cells": 67,
       "code_cells": 27,
       "errors": 0,
       "unexecuted": 0
     },
-    "labs/lab-04/DSP2026 Lab4 24207008 22207056.ipynb": {
+    "labs/lab-04/dsp-lab-04.ipynb": {
       "cells": 33,
       "code_cells": 11,
       "errors": 0,
       "unexecuted": 0
     },
-    "labs/lab-05/DSP2026 Lab5 24207008 22207056.ipynb": {
+    "labs/lab-05/dsp-lab-05.ipynb": {
       "cells": 38,
       "code_cells": 15,
       "errors": 0,
       "unexecuted": 0
     },
-    "labs/lab-06/DSP2026 Lab6 22207056 24207008.ipynb": {
+    "labs/lab-06/dsp-lab-06.ipynb": {
       "cells": 31,
       "code_cells": 11,
       "errors": 0,
       "unexecuted": 0
     },
-    "labs/lab-07/DSP2026 Lab7 22207056 24207008.ipynb": {
+    "labs/lab-07/dsp-lab-07.ipynb": {
       "cells": 54,
       "code_cells": 26,
       "errors": 0,
       "unexecuted": 0
     },
-    "exam-review/rapid-review/DSP2026 LabOnTap 22207056 24207008.ipynb": {
+    "exam-review/rapid-review/dsp-rapid-review.ipynb": {
       "cells": 23,
       "code_cells": 14,
       "errors": 0,
@@ -51,44 +51,44 @@
     }
   },
   "pdfs": {
-    "labs/lab-01/DSP2025 Lab1 22207056 24207008.pdf": {
+    "labs/lab-01/dsp-lab-01.pdf": {
       "pages": 21,
-      "text_characters": 12205,
+      "text_characters": 12180,
       "replacement_characters": 0
     },
-    "labs/lab-02/DSP2026 Lab2 22207056 24207008.pdf": {
+    "labs/lab-02/dsp-lab-02.pdf": {
       "pages": 20,
-      "text_characters": 17889,
+      "text_characters": 17864,
       "replacement_characters": 0
     },
-    "labs/lab-03/DSP2026 Lab3 22207056 24207008.pdf": {
+    "labs/lab-03/dsp-lab-03.pdf": {
       "pages": 34,
-      "text_characters": 39326,
+      "text_characters": 39301,
       "replacement_characters": 0
     },
-    "labs/lab-04/DSP2026 Lab4 24207008 22207056.pdf": {
+    "labs/lab-04/dsp-lab-04.pdf": {
       "pages": 18,
-      "text_characters": 20677,
+      "text_characters": 20653,
       "replacement_characters": 0
     },
-    "labs/lab-05/DSP2026 Lab5 24207008 22207056.pdf": {
+    "labs/lab-05/dsp-lab-05.pdf": {
       "pages": 20,
-      "text_characters": 21685,
+      "text_characters": 21660,
       "replacement_characters": 0
     },
-    "labs/lab-06/DSP2026 Lab6 22207056 24207008.pdf": {
+    "labs/lab-06/dsp-lab-06.pdf": {
       "pages": 15,
-      "text_characters": 21885,
+      "text_characters": 21865,
       "replacement_characters": 0
     },
-    "labs/lab-07/DSP2026 Lab7 22207056 24207008.pdf": {
+    "labs/lab-07/dsp-lab-07.pdf": {
       "pages": 20,
-      "text_characters": 24040,
+      "text_characters": 24015,
       "replacement_characters": 0
     },
-    "exam-review/rapid-review/DSP2026 LabOnTap 22207056 24207008.pdf": {
+    "exam-review/rapid-review/dsp-rapid-review.pdf": {
       "pages": 14,
-      "text_characters": 13254,
+      "text_characters": 13234,
       "replacement_characters": 0
     },
     "exam-review/worked-papers/OnTapDSP01_Solved.pdf": {

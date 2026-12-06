@@ -1,6 +1,6 @@
 # Academic Use Notice
 
-This repository documents completed coursework by Luong Hai Long (22207056) and Tran Tan Dat (24207008) for the Digital Signal Processing laboratory at VNUHCM - University of Science.
+This repository documents completed coursework by Luong Hai Long and Tran Tan Dat for the Digital Signal Processing laboratory at VNUHCM - University of Science.
 
 The repository contains student-authored notebooks, reports, generated figures, and the audio fixtures required by the published work. Lecturer textbooks, assignment templates, browser profiles, OCR workspaces, local environments, and temporary render files are intentionally excluded.
 

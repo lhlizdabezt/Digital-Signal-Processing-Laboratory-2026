@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  Completed laboratory and exam-review work by <strong>Luong Hai Long (22207056)</strong> and <strong>Tran Tan Dat (24207008)</strong>, Faculty of Electronics and Telecommunications, VNUHCM - University of Science.
+  Completed laboratory and exam-review work by <strong>Luong Hai Long</strong> and <strong>Tran Tan Dat</strong>, Faculty of Electronics and Telecommunications, VNUHCM - University of Science.
 </p>
 
 <p align="center">
@@ -24,20 +24,20 @@
 
 This repository follows the course sequence from time-domain signals and discrete-time systems through Fourier analysis and practical digital-filter design. Every study includes its executed Jupyter notebook and searchable PDF report. Required audio fixtures are stored beside the notebooks that use them.
 
-Repository documentation is written in US English. Submitted notebooks and reports retain the course language, equations, and lecturer-aligned notation of the original assignments.
+Repository documentation uses US English. The public notebooks and reports preserve the course language, equations, and author credit from the original assignments.
 
 | Study | Engineering focus | Notebook | Report | Evidence |
 |---|---|---|---|---|
-| Lab 1 | Time-domain signals, sampling, aliasing, and synthesized tones | [IPYNB](labs/lab-01/DSP2025%20Lab1%2022207056%2024207008.ipynb) | [PDF](labs/lab-01/DSP2025%20Lab1%2022207056%2024207008.pdf) | 57 cells, 23 executed code cells, 21 pages |
-| Lab 2 | Discrete-time LTI systems, convolution, and time-domain properties | [IPYNB](labs/lab-02/DSP2026%20Lab2%2022207056%2024207008.ipynb) | [PDF](labs/lab-02/DSP2026%20Lab2%2022207056%2024207008.pdf) | 53 cells, 18 executed code cells, 20 pages |
-| Lab 3 | DTFT/DFT, spectra, Parseval verification, and gunshot-audio analysis | [IPYNB](labs/lab-03/DSP2026%20Lab3%2022207056%2024207008.ipynb) | [PDF](labs/lab-03/DSP2026%20Lab3%2022207056%2024207008.pdf) | 67 cells, 27 executed code cells, 34 pages |
-| Lab 4 | Frequency response, `scipy.signal.freqz`, and LTI audio filtering | [IPYNB](labs/lab-04/DSP2026%20Lab4%2024207008%2022207056.ipynb) | [PDF](labs/lab-04/DSP2026%20Lab4%2024207008%2022207056.pdf) | 33 cells, 11 executed code cells, 18 pages |
-| Lab 5 | FIR window and Kaiser design with violin-noise removal | [IPYNB](labs/lab-05/DSP2026%20Lab5%2024207008%2022207056.ipynb) | [PDF](labs/lab-05/DSP2026%20Lab5%2024207008%2022207056.pdf) | 38 cells, 15 executed code cells, 20 pages |
-| Lab 6 | Butterworth, Chebyshev I/II, and Elliptic IIR filtering | [IPYNB](labs/lab-06/DSP2026%20Lab6%2022207056%2024207008.ipynb) | [PDF](labs/lab-06/DSP2026%20Lab6%2022207056%2024207008.pdf) | 31 cells, 11 executed code cells, 15 pages |
-| Lab 7 | Spectrum analysis; FIR/IIR notch, band-pass, and reconstruction filters | [IPYNB](labs/lab-07/DSP2026%20Lab7%2022207056%2024207008.ipynb) | [PDF](labs/lab-07/DSP2026%20Lab7%2022207056%2024207008.pdf) | 54 cells, 26 executed code cells, 20 pages |
-| Rapid review | FFT, frequency response, FIR, IIR, and three reference exam codes | [IPYNB](exam-review/rapid-review/DSP2026%20LabOnTap%2022207056%2024207008.ipynb) | [PDF](exam-review/rapid-review/DSP2026%20LabOnTap%2022207056%2024207008.pdf) | 23 cells, 14 executed code cells, 14 pages |
+| Lab 1 | Time-domain signals, sampling, aliasing, and synthesized tones | [IPYNB](labs/lab-01/dsp-lab-01.ipynb) | [PDF](labs/lab-01/dsp-lab-01.pdf) | 57 cells, 23 executed code cells, 21 pages |
+| Lab 2 | Discrete-time LTI systems, convolution, and time-domain properties | [IPYNB](labs/lab-02/dsp-lab-02.ipynb) | [PDF](labs/lab-02/dsp-lab-02.pdf) | 53 cells, 18 executed code cells, 20 pages |
+| Lab 3 | DTFT/DFT, spectra, Parseval verification, and gunshot-audio analysis | [IPYNB](labs/lab-03/dsp-lab-03.ipynb) | [PDF](labs/lab-03/dsp-lab-03.pdf) | 67 cells, 27 executed code cells, 34 pages |
+| Lab 4 | Frequency response, `scipy.signal.freqz`, and LTI audio filtering | [IPYNB](labs/lab-04/dsp-lab-04.ipynb) | [PDF](labs/lab-04/dsp-lab-04.pdf) | 33 cells, 11 executed code cells, 18 pages |
+| Lab 5 | FIR window and Kaiser design with violin-noise removal | [IPYNB](labs/lab-05/dsp-lab-05.ipynb) | [PDF](labs/lab-05/dsp-lab-05.pdf) | 38 cells, 15 executed code cells, 20 pages |
+| Lab 6 | Butterworth, Chebyshev I/II, and Elliptic IIR filtering | [IPYNB](labs/lab-06/dsp-lab-06.ipynb) | [PDF](labs/lab-06/dsp-lab-06.pdf) | 31 cells, 11 executed code cells, 15 pages |
+| Lab 7 | Spectrum analysis; FIR/IIR notch, band-pass, and reconstruction filters | [IPYNB](labs/lab-07/dsp-lab-07.ipynb) | [PDF](labs/lab-07/dsp-lab-07.pdf) | 54 cells, 26 executed code cells, 20 pages |
+| Rapid review | FFT, frequency response, FIR, IIR, and three reference exam codes | [IPYNB](exam-review/rapid-review/dsp-rapid-review.ipynb) | [PDF](exam-review/rapid-review/dsp-rapid-review.pdf) | 23 cells, 14 executed code cells, 14 pages |
 
-Three compact solved papers are available under [`exam-review/worked-papers`](exam-review/worked-papers). Standalone HTML exports for all eight studies are included in the latest release rather than duplicated in Git history.
+Three compact solved papers are available under [`exam-review/worked-papers`](exam-review/worked-papers). Standalone HTML exports for all eight studies are available in the latest release.
 
 ## Visual evidence
 
@@ -140,11 +140,11 @@ The current release passed these publication checks:
 - 8 structurally valid notebooks with 356 cells and 145 executed code cells.
 - 0 notebook error outputs and 0 unexecuted non-empty code cells.
 - 11 searchable PDFs with 180 pages and no Unicode replacement characters.
-- Both student IDs and names found in every submitted notebook; both IDs found in every submitted report.
+- Both authors credited in all eight notebook and report pairs. The public filenames, source text, and metadata omit student identifiers.
 - 10 required audio files present and non-empty.
 - README links resolve locally; project SVGs use ASCII-safe English text with no path, line, or polyline elements.
 
-The audit checks saved execution state, PDF text layers, page counts, identity metadata, audio fixtures, local links, and SVG structure. It does not claim numerical equivalence across every future SciPy release.
+The audit checks saved execution state, PDF text layers, page counts, attribution, privacy, audio fixtures, local links, and SVG structure.
 
 ## FAQ
 
@@ -160,10 +160,6 @@ They are source material rather than student-authored portfolio artifacts. Publi
 
 They are machine-specific build residue, not coursework evidence. Excluding them keeps the repository reproducible and prevents cached local data from being published.
 
-### Why do some filenames list the student IDs in a different order?
-
-Final submitted filenames are preserved. The audit verifies both students inside every notebook and report.
-
 ### Can I reuse the solutions?
 
 Use them for study and comparison only. Follow your institution's academic-integrity rules and do not submit this work as your own.
@@ -172,12 +168,11 @@ Use them for study and comparison only. Follow your institution's academic-integ
 
 | Item | Details |
 |---|---|
-| Primary maintainer | [Luong Hai Long](https://github.com/lhlizdabezt), student ID 22207056 |
-| Coursework teammate | Tran Tan Dat, student ID 24207008 |
+| Primary maintainer | [Luong Hai Long](https://github.com/lhlizdabezt) |
+| Coursework teammate | Tran Tan Dat |
 | Faculty | Faculty of Electronics and Telecommunications |
 | University | VNUHCM - University of Science |
 | Work email | [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com) |
-| Student email | [22207056@student.hcmus.edu.vn](mailto:22207056@student.hcmus.edu.vn) |
 | Phone | [+84 988 114 708](tel:+84988114708) |
 | LinkedIn | [linkedin.com/in/lhlizdabezt](https://www.linkedin.com/in/lhlizdabezt) |
 | Facebook | [facebook.com/wageseadrake](https://www.facebook.com/wageseadrake) |
